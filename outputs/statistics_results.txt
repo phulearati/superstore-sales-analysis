@@ -1,0 +1,36 @@
+=== 1. DESCRIPTIVE STATISTICS ===
+count     9799.00
+mean       230.76
+std        626.68
+min          0.44
+25%         17.25
+50%         54.48
+75%        210.57
+max      22638.48
+Median: 54.48 | Skewness: 12.98 | Kurtosis: 304.41
+
+=== 2. 95% CONFIDENCE INTERVAL FOR MEAN SALES ===
+Mean = 230.76, 95% CI = (218.35, 243.17)
+
+=== 3. OUTLIERS (IQR METHOD) ===
+Upper fence = 500.56; outliers = 1145 (11.7% of rows)
+
+=== 4. NORMALITY (Shapiro-Wilk on 5000 sample) ===
+W = 0.3238, p = 8.215e-87 -> NOT normal (right skewed)
+Skewness after log transform: 0.28
+
+=== 5. ANOVA + KRUSKAL-WALLIS: Sales across Segments ===
+ANOVA F = 0.586, p = 0.5566 -> NOT significant (p >= 0.05)
+Kruskal-Wallis H = 0.455, p = 0.7965 -> NOT significant (p >= 0.05)
+
+=== 6. ANOVA: Sales across Categories ===
+F = 262.141, p = 1.246e-111 -> SIGNIFICANT (p < 0.05)
+
+=== 7. WELCH T-TEST: Consumer vs Corporate (log sales) ===
+t = -0.689, p = 0.4911 -> NOT significant (p >= 0.05)
+
+=== 8. CHI-SQUARE: Ship Mode vs Segment ===
+Chi2 = 25.837, dof = 6, p = 0.0002388 -> SIGNIFICANT (p < 0.05)
+
+=== 9. CORRELATION: Sales vs Ship Days (Spearman) ===
+rho = -0.0143, p = 0.1578 -> NOT significant (p >= 0.05)
